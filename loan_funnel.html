@@ -1,0 +1,22 @@
+
+<style>
+.fn {font-family: Inter, 'Segoe UI', Arial, sans-serif; background: #ffffff; color: #1f2430;
+     padding: 22px 26px; border-radius: 12px; border: 1px solid #e3e6ec; max-width: 940px;}
+.fn h3 {margin: 0 0 4px; font-size: 18px; color: #1f2430;}
+.fn .sub {color: #6b7280; font-size: 13px; margin-bottom: 18px;}
+.fn .row {display: grid; grid-template-columns: 110px 1fr 80px 70px 84px;
+          align-items: center; gap: 12px; margin: 8px 0;}
+.fn .head {font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: #9aa0ab;}
+.fn .lab {font-size: 13px; font-weight: 600;}
+.fn .track {background: #f3f4f7; border-radius: 6px; height: 38px;
+            display: flex; justify-content: center;}
+.fn .bar {height: 100%; border-radius: 6px;}
+.fn .num {font-size: 14px; font-weight: 700; text-align: right;}
+.fn .pct {font-size: 12px; color: #6b7280; text-align: right;}
+.fn .loss {font-size: 12px; font-weight: 600; text-align: center; border-radius: 20px;
+           padding: 4px 0; background: #eef0f4; color: #4b5563;}
+.fn .loss.max {background: #fde8e8; color: #b42318;}
+.fn .foot {margin-top: 16px; font-size: 12px; color: #6b7280;
+           border-top: 1px solid #eceef2; padding-top: 10px; line-height: 1.5;}
+</style>
+<div class="fn"><h3>27,932 applications to 2,112 disbursals: 7.6% end to end</h3><div class="sub">Retail loan application funnel, stage-wise conversion</div><div class="row head"><div>Stage</div><div></div><div style="text-align:right">Applicants</div><div style="text-align:right">% of apps</div><div style="text-align:center">Step loss</div></div><div class="row"><div class="lab">Application</div><div class="track"><div class="bar" style="width:100.0%;background:#7a1c24"></div></div><div class="num">27,932</div><div class="pct">100.0%</div><div></div></div><div class="row"><div class="lab">KYC</div><div class="track"><div class="bar" style="width:82.1%;background:#99303a"></div></div><div class="num">22,942</div><div class="pct">82.1%</div><div class="loss">-17.9%</div></div><div class="row"><div class="lab">Credit Check</div><div class="track"><div class="bar" style="width:75.7%;background:#b6504f"></div></div><div class="num">21,142</div><div class="pct">75.7%</div><div class="loss">-7.8%</div></div><div class="row"><div class="lab">Eligibility</div><div class="track"><div class="bar" style="width:28.4%;background:#d0775a"></div></div><div class="num">7,922</div><div class="pct">28.4%</div><div class="loss">-62.5%</div></div><div class="row"><div class="lab">Disbursal</div><div class="track"><div class="bar" style="width:7.6%;background:#e6a266"></div></div><div class="num">2,112</div><div class="pct">7.6%</div><div class="loss max">-73.3%</div></div><div class="foot">Eligibility is the rules engine output (Approve and Refer both pass). KYC, credit check and disbursal losses are modelled at 18%, 8% and 12%; referred applicants are not assumed to disburse. The largest step loss is highlighted.</div></div>
